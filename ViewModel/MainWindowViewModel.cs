@@ -11,6 +11,7 @@ using CommLibrary;
 using Microsoft.Extensions.DependencyInjection;
 using UC_FileEncryption;
 using CommLibrary.Enum;
+using System.Numerics;
 
 namespace UtilityManager.ViewModel
 {
@@ -115,7 +116,30 @@ namespace UtilityManager.ViewModel
             }
         }
 
-        public bool GetEncryptFile(string FilePath)
+        private byte[] GetRandomNumber()
+        {
+            return RandomNumberGenerator.GetBytes(16);
+        }
+
+        private byte[] ConvStringToBytes(string StringItem)
+        {
+            return Encoding.UTF32.GetBytes(StringItem);
+        }
+
+        private string ConvBytesToString(byte[] BytesItem)
+        {
+            return Encoding.UTF32.GetString(BytesItem, 0, BytesItem.Length);
+        }
+
+        private byte[] GetHashKey(string PassWord, byte[] EncryptSalt)
+        {
+            using (Rfc2898DeriveBytes rfcByte = new Rfc2898DeriveBytes(PassWord, EncryptSalt, 1000, HashAlgorithmName.SHA256))
+            {
+                return rfcByte.GetBytes(32);
+            }
+        }
+
+        public bool GetEncryptFile(string FilePath, string PassWord)
         {
             try
             {
@@ -128,10 +152,20 @@ namespace UtilityManager.ViewModel
                     readData = Encoding.UTF8.GetString(buffer, 0, readFile);
                 }
 
+                byte[] byteSalt = GetRandomNumber(); // salt = rfc(password + salt)
+                byte[] byteIv = GetRandomNumber();
+                byte[] byteKey = GetHashKey(PassWord, byteSalt);
+
+                byte[] encryptData = AesEncrypt(readData, byteKey, byteIv);
+
                 using (FileStream file = new FileStream(FilePath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
                 {
-                    byte[] encrypt = AesEncrypt(readData, KeyData, IvData);
-                    file.Write(encrypt, 0, encrypt.Length);
+                    using (BinaryWriter binWriter = new BinaryWriter(file))
+                    {
+                        binWriter.Write(byteSalt, 0, byteSalt.Length);
+                        binWriter.Write(byteIv, 0, byteIv.Length);
+                        binWriter.Write(encryptData, 0, encryptData.Length);
+                    }
                 }
 
                 return true;
@@ -143,24 +177,25 @@ namespace UtilityManager.ViewModel
             }
         }
 
-        public bool GetDecryptFile(string FilePath)
+        public bool GetDecryptFile(string FilePath, string PassWord)
         {
             try
             {
-                string readData = string.Empty;
-
                 using (FileStream FileStream = new FileStream(FilePath, FileMode.Open, FileAccess.Read, FileShare.None))
                 {
-                    byte[] buffer = new byte[FileStream.Length];
-                    int readFile = FileStream.Read(buffer, 0, buffer.Length);
-                    byte[] decrypt = AesDecrypt(buffer, KeyData, IvData);
-                    readData = Encoding.UTF8.GetString(decrypt, 0, readFile);
-                }
+                    using (BinaryReader binReader = new BinaryReader(FileStream))
+                    {
+                        byte[] readSalt = binReader.ReadBytes(16);
+                        byte[] readIv = binReader.ReadBytes(16);
+                        byte[] readData = binReader.ReadBytes((int)(FileStream.Length - FileStream.Position));
+                        byte[] getKey = GetHashKey(PassWord, readSalt);
 
-                using (FileStream file = new FileStream(FilePath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
-                {
-                    byte[] writeData = Encoding.UTF8.GetBytes(readData);
-                    file.Write(writeData, 0, writeData.Length);
+                        byte[] decryptData = AesDecrypt(readData, getKey, readIv);
+
+                        // 복호화 완료 한 파일
+                        string decrpytPath = Path.ChangeExtension(FilePath, ".txt");
+                        File.WriteAllBytes(decrpytPath, decryptData);
+                    }
                 }
 
                 return true;
