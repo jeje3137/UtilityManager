@@ -12,6 +12,8 @@ using Microsoft.Extensions.DependencyInjection;
 using UC_FileEncryption;
 using CommLibrary.Enum;
 using System.Numerics;
+using CommunityToolkit.Mvvm.Input;
+using Microsoft.Win32;
 
 namespace UtilityManager.ViewModel
 {
@@ -41,6 +43,76 @@ namespace UtilityManager.ViewModel
                 eDisplayName.FileEncryption => _srProvider.GetRequiredService<FileEncryption>()
             };
         }
+
+        [ObservableProperty]
+        private string _encryptPath = string.Empty;
+
+        [ObservableProperty]
+        private string _decryptPath = string.Empty;
+
+        [RelayCommand]
+        private async Task EncryptDialog()
+        {
+            OpenFileDialog folderDig = new OpenFileDialog()
+            {
+                Title = "암호화 생성 폴더 경로 지정",
+                Filter = "모든 파일 (*.*)|*.*"
+            };
+
+            if (folderDig.ShowDialog() == true)
+            {
+                EncryptPath = folderDig.FileName;
+            }
+        }
+
+        [RelayCommand]
+        private async Task DecryptDialog()
+        {
+            OpenFileDialog folderDig = new OpenFileDialog()
+            {
+                Title = "복호화 생성 폴더 경로 지정",
+                Filter = "모든 파일 (*.*)|*.*"
+            };
+
+            if (folderDig.ShowDialog() == true)
+            {
+                DecryptPath = folderDig.FileName;
+            }
+        }
+
+        [RelayCommand]
+        private async Task Encrypt()
+        {
+            try
+            {
+                // TODO: 패스워드 입력 Dialog 제작 필요
+                bool encryptResult = GetEncryptFile(EncryptPath, "TestPassWord");
+
+                if (encryptResult == false)
+                    throw new Exception("[GetEncryptFile] 파일 암호화 중 오류 발생");
+            }
+            catch (Exception ex)
+            {
+                Trace.WriteLine(ex);
+            }
+        }
+
+        [RelayCommand]
+        private async Task Decrypt()
+        {
+            try
+            {
+                bool decryptResult = GetDecryptFile(DecryptPath, "TestPassWord");
+
+                if (decryptResult == false)
+                    throw new Exception("[GetDecryptFile] 파일 복호화 중 오류 발생");
+            }
+            catch (Exception ex)
+            {
+                Trace.WriteLine(ex);
+            }
+        }
+
 
         public static readonly byte[] KeyData =
         [
@@ -158,7 +230,11 @@ namespace UtilityManager.ViewModel
 
                 byte[] encryptData = AesEncrypt(readData, byteKey, byteIv);
 
-                using (FileStream file = new FileStream(FilePath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
+                var dirRoot = Path.GetDirectoryName(FilePath);
+                var fileName = Path.GetFileNameWithoutExtension(FilePath) + "_Encrypt.txt";
+
+                string EncryptPath = Path.Combine(dirRoot, fileName);
+                using (FileStream file = new FileStream(EncryptPath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
                 {
                     using (BinaryWriter binWriter = new BinaryWriter(file))
                     {
@@ -193,7 +269,10 @@ namespace UtilityManager.ViewModel
                         byte[] decryptData = AesDecrypt(readData, getKey, readIv);
 
                         // 복호화 완료 한 파일
-                        string decrpytPath = Path.ChangeExtension(FilePath, ".txt");
+                        var dirRoot = Path.GetDirectoryName(FilePath);
+                        var fileName = Path.GetFileNameWithoutExtension(FilePath) + "_Decrypt.txt";
+
+                        string decrpytPath = Path.Combine(dirRoot, fileName);
                         File.WriteAllBytes(decrpytPath, decryptData);
                     }
                 }
