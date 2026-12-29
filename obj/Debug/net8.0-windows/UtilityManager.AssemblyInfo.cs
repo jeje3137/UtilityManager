@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UtilityManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fefb57cd3ee6305d63d6c4dd7448a1f74ab31603")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d11a600820b594b558d9673ca543ee0ba607c1f")]
 [assembly: System.Reflection.AssemblyProductAttribute("UtilityManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UtilityManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
