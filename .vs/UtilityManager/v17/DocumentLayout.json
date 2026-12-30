@@ -1,7 +1,76 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\MainView\\",
-  "Documents": [],
+  "WorkspaceRootPath": "E:\\C#\\UtilityManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|e:\\c#\\utilitymanager\\comm\\iwindowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|solutionrelative:comm\\iwindowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|e:\\c#\\utilitymanager\\comm\\windowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|solutionrelative:comm\\windowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\service\\iaescrypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\service\\iaescrypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|e:\\c#\\utilitymanager\\comm\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|solutionrelative:comm\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\dialog\\passwordmsgbox.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\dialog\\passwordmsgbox.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|e:\\c#\\utilitymanager\\comm\\converter\\convdisplaynametoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|solutionrelative:comm\\converter\\convdisplaynametoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|e:\\c#\\utilitymanager\\utilitymanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|solutionrelative:utilitymanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\viewmodel\\passwordmsgboxviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\viewmodel\\passwordmsgboxviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\fileencryption.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\fileencryption.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\fileencryption.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\fileencryption.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|e:\\c#\\utilitymanager\\utilitymanager\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|solutionrelative:utilitymanager\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|e:\\c#\\utilitymanager\\utilitymanager\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|solutionrelative:utilitymanager\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\viewmodel\\fileencryptionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\viewmodel\\fileencryptionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|e:\\c#\\utilitymanager\\utilitymanager\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C00329DF-B572-4753-3F28-42674EED3D97}|UtilityManager\\UtilityManager.csproj|solutionrelative:utilitymanager\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|e:\\c#\\utilitymanager\\comm\\enum\\edialogmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C5A067-AD6C-1EC9-E9D6-B3D1D79DFBA6}|Comm\\CommLibrary.csproj|solutionrelative:comm\\enum\\edialogmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\model\\cryptoinfos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\model\\cryptoinfos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|e:\\c#\\utilitymanager\\uc_fileencryption\\dialog\\passwordmsgbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3BCC75C4-6998-4768-9666-17A6CB6006D2}|UC_FileEncryption\\UC_FileEncryption.csproj|solutionrelative:uc_fileencryption\\dialog\\passwordmsgbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +78,252 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "UtilityManager\\MainWindow.xaml",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager\\MainWindow.xaml",
+              "RelativeToolTip": "UtilityManager\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-15T05:20:49.245Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConvDisplayNameToEnum.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\Comm\\Converter\\ConvDisplayNameToEnum.cs",
+              "RelativeDocumentMoniker": "Comm\\Converter\\ConvDisplayNameToEnum.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\Comm\\Converter\\ConvDisplayNameToEnum.cs",
+              "RelativeToolTip": "Comm\\Converter\\ConvDisplayNameToEnum.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T03:58:20.507Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PassWordMsgBoxViewModel.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\ViewModel\\PassWordMsgBoxViewModel.cs",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\ViewModel\\PassWordMsgBoxViewModel.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\ViewModel\\PassWordMsgBoxViewModel.cs",
+              "RelativeToolTip": "UC_FileEncryption\\ViewModel\\PassWordMsgBoxViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T11:22:53.398Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IWindowService.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\Comm\\IWindowService.cs",
+              "RelativeDocumentMoniker": "Comm\\IWindowService.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\Comm\\IWindowService.cs",
+              "RelativeToolTip": "Comm\\IWindowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:20:55.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FileEncryptionViewModel.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\ViewModel\\FileEncryptionViewModel.cs",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\ViewModel\\FileEncryptionViewModel.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\ViewModel\\FileEncryptionViewModel.cs",
+              "RelativeToolTip": "UC_FileEncryption\\ViewModel\\FileEncryptionViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:15:33.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FileEncryption.xaml.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\FileEncryption.xaml.cs",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\FileEncryption.xaml.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\FileEncryption.xaml.cs",
+              "RelativeToolTip": "UC_FileEncryption\\FileEncryption.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:14:24.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PassWordMsgBox.xaml.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml.cs",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml.cs",
+              "RelativeToolTip": "UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:14:20.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\Comm\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Comm\\DependencyInjection.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\Comm\\DependencyInjection.cs",
+              "RelativeToolTip": "Comm\\DependencyInjection.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:12:02.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAesCrypto.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Service\\IAesCrypto.cs",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\Service\\IAesCrypto.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Service\\IAesCrypto.cs",
+              "RelativeToolTip": "UC_FileEncryption\\Service\\IAesCrypto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T13:14:30.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager\\App.xaml.cs",
+              "RelativeDocumentMoniker": "UtilityManager\\App.xaml.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager\\App.xaml.cs",
+              "RelativeToolTip": "UtilityManager\\App.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:11:59.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "eDialogMode.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\Comm\\Enum\\eDialogMode.cs",
+              "RelativeDocumentMoniker": "Comm\\Enum\\eDialogMode.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\Comm\\Enum\\eDialogMode.cs",
+              "RelativeToolTip": "Comm\\Enum\\eDialogMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T12:58:45.182Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CryptoInfos.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Model\\CryptoInfos.cs",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\Model\\CryptoInfos.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Model\\CryptoInfos.cs",
+              "RelativeToolTip": "UC_FileEncryption\\Model\\CryptoInfos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T13:29:22.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PassWordMsgBox.xaml",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml",
+              "RelativeToolTip": "UC_FileEncryption\\Dialog\\PassWordMsgBox.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-21T11:04:56.716Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "db9a8700-9b65-45f5-87a7-f5e60c0043a0",
+        "Display": 1,
+        "X": 364,
+        "Y": 154,
+        "Width": 1557,
+        "Height": 768,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileEncryption.xaml",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UC_FileEncryption\\FileEncryption.xaml",
+              "RelativeDocumentMoniker": "UC_FileEncryption\\FileEncryption.xaml",
+              "ToolTip": "E:\\C#\\UtilityManager\\UC_FileEncryption\\FileEncryption.xaml",
+              "RelativeToolTip": "UC_FileEncryption\\FileEncryption.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-15T07:05:55.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WindowService.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\Comm\\WindowService.cs",
+              "RelativeDocumentMoniker": "Comm\\WindowService.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\Comm\\WindowService.cs",
+              "RelativeToolTip": "Comm\\WindowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T07:06:06.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "UtilityManager\\ViewModel\\MainWindowViewModel.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeToolTip": "UtilityManager\\ViewModel\\MainWindowViewModel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwOkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T07:00:32.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UtilityManager\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager\\MainWindow.xaml.cs",
+              "RelativeToolTip": "UtilityManager\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:15:03.157Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFCDEFA6-9EE6-4B53-A815-3E525BBB1197}|DependencyInjection\\CommLibrary.csproj|e:\\c#\\utilitymanager\\utilitymanager_sln\\dependencyinjection\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFCDEFA6-9EE6-4B53-A815-3E525BBB1197}|DependencyInjection\\CommLibrary.csproj|solutionrelative:dependencyinjection\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFCDEFA6-9EE6-4B53-A815-3E525BBB1197}|DependencyInjection\\CommLibrary.csproj|e:\\c#\\utilitymanager\\utilitymanager_sln\\dependencyinjection\\iwindowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFCDEFA6-9EE6-4B53-A815-3E525BBB1197}|DependencyInjection\\CommLibrary.csproj|solutionrelative:dependencyinjection\\iwindowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFCDEFA6-9EE6-4B53-A815-3E525BBB1197}|DependencyInjection\\CommLibrary.csproj|e:\\c#\\utilitymanager\\utilitymanager_sln\\dependencyinjection\\windowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFCDEFA6-9EE6-4B53-A815-3E525BBB1197}|DependencyInjection\\CommLibrary.csproj|solutionrelative:dependencyinjection\\windowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\ViewModel\\MainWindowViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml.cs",
+              "ToolTip": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml.cs",
+              "RelativeToolTip": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T04:09:13.817Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T04:06:16.975Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml",
+              "ToolTip": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml",
+              "RelativeToolTip": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-01T06:44:33.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml",
+              "RelativeDocumentMoniker": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml",
+              "ToolTip": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml",
+              "RelativeToolTip": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-01T04:09:03.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WindowService.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\DependencyInjection\\WindowService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\WindowService.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\DependencyInjection\\WindowService.cs",
+              "RelativeToolTip": "DependencyInjection\\WindowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T03:59:39.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IWindowService.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\DependencyInjection\\IWindowService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\IWindowService.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\DependencyInjection\\IWindowService.cs",
+              "RelativeToolTip": "DependencyInjection\\IWindowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T03:59:00.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\DependencyInjection\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\DependencyInjection.cs",
+              "ToolTip": "E:\\C#\\UtilityManager\\UtilityManager_Sln\\DependencyInjection\\DependencyInjection.cs",
+              "RelativeToolTip": "DependencyInjection\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T03:40:06.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\ViewModel\\MainWindowViewModel.cs",
+              "ToolTip": "E:\\C#\\File_Encrypt\\FileEncryption\\FileEncryption\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeToolTip": "..\\..\\File_Encrypt\\FileEncryption\\FileEncryption\\ViewModel\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T04:28:24.697Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

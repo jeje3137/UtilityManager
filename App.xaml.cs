@@ -7,6 +7,7 @@ using Microsoft.Extensions.DependencyInjection;
 using UC_FileEncryption;
 using UC_FileEncryption.ViewModel;
 using Microsoft.Extensions.DependencyInjection.Extensions;
+using UC_FileEncryption.Dialog;
 
 namespace UtilityManager
 {
@@ -24,6 +25,7 @@ namespace UtilityManager
                 .InitService<MainWindow, MainWindowViewModel>()
                 .AddService<IWindowService, WindowService>()
                 .AddView<FileEncryption, FileEncryptionViewModel>()
+                .AddView<PassWordMsgBox, PassWordMsgBoxViewModel>()
                 .BuildServiceProvider();
         }
 
